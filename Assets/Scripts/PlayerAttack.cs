@@ -6,7 +6,7 @@ using UnityEngine;
 public class PlayerAttack : MonoBehaviour
 {  // Update is called once per 
     public EnemyHealth enemyhealth;
-    public float attackRange = 1.5f;
+    //public float attackRange = 1.5f;
     public Transform player;
     private float nextAttackTime;
     [SerializeField] private float cooldownTime = 1.0f;
@@ -31,7 +31,7 @@ public class PlayerAttack : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.P))
             {
                 Debug.Log("atk");
-                RaycastHit2D hit = Physics2D.BoxCast(transform.position, Vector3.one*0.5f, 0, transform.right, 1.1f, enemyLayer);
+                RaycastHit2D hit = Physics2D.BoxCast(transform.position, Vector3.one*0.5f, 0, transform.right, 2.0f, enemyLayer);
                 if(hit != null)
                 {
                     Debug.Log("Hit box " + hit.transform.gameObject.name);

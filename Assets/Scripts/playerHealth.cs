@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using System.Collections;
 using Unity.VisualScripting;
+using UnityEngine.SceneManagement;
 
 public class playerHealth : MonoBehaviour
 {
@@ -25,6 +26,8 @@ public class playerHealth : MonoBehaviour
         if (playerhealth <= 0)
         {
             Destroy(gameObject);
+            SceneManager.LoadScene(3);
+
         }
 
         Healthtext.text = $"Health {playerhealth}";
