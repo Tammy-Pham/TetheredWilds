@@ -3,7 +3,6 @@ using System.Collections;
 using TMPro;
 using UnityEditor;
 using UnityEngine;
-using static UnityEditor.Rendering.MaterialUpgrader;
 
 public class dialogueDisplay : MonoBehaviour
 {

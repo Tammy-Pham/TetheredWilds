@@ -1,5 +1,4 @@
 using System.Collections;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class playerControls : MonoBehaviour
@@ -34,7 +33,7 @@ public class playerControls : MonoBehaviour
             moveInput = 1f;
             animator.Play("run");
         }
-        else if(moveInput == 0f)
+        else
         {
             animator.Play("Idle");
         }
@@ -43,17 +42,18 @@ public class playerControls : MonoBehaviour
 
         if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
         {
-            animator.Play("Jump");
+            
             rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
             if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
             isGrounded = false;
             Debug.Log("jump");
-           
+            animator.Play("Jump");
+
         }
 
         if (Input.GetKeyDown(KeyCode.S))
         {
-            if(doubleTapTime > Time.time && lastKeyCode == KeyCode.S)
+            if (doubleTapTime > Time.time && lastKeyCode == KeyCode.S)
             {
                 //will only make you dash left
                 StartCoroutine(Dash(-1f));
