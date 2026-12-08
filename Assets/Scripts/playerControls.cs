@@ -36,17 +36,19 @@ public class playerControls : MonoBehaviour
         }
         else if(moveInput == 0f)
         {
-            animator.Play("idle");
+            animator.Play("Idle");
         }
 
 
 
         if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
         {
+            animator.Play("Jump");
             rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
             if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
             isGrounded = false;
             Debug.Log("jump");
+           
         }
 
         if (Input.GetKeyDown(KeyCode.S))
