@@ -33,24 +33,16 @@ public class playerControls : MonoBehaviour
             moveInput = 1f;
             animator.Play("run");
         }
-        else
+        else if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
         {
-            animator.Play("Idle");
-        }
 
-        if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
-        {
-            
             rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
             if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
             isGrounded = false;
             Debug.Log("jump");
             animator.Play("Jump");
 
-        }
-
-        }
-        else if (Input.GetKeyDown(KeyCode.S))
+        } else if (Input.GetKeyDown(KeyCode.S))
         {
             if (doubleTapTime > Time.time && lastKeyCode == KeyCode.S)
             {
@@ -66,9 +58,6 @@ public class playerControls : MonoBehaviour
             }
 
             lastKeyCode = KeyCode.S;
-        } else if (Input.GetKeyDown(KeyCode.p))
-        {
-            animator.Play("Attack");
         }
         else
         {
@@ -118,3 +107,4 @@ public class playerControls : MonoBehaviour
         rb.gravityScale = gravity;
     }
 }
+

@@ -9,7 +9,7 @@ public class PlayerAttack : MonoBehaviour
     private float nextAttackTime;
     [SerializeField] private float cooldownTime = 1.0f;
     [SerializeField] private LayerMask enemyLayer;
-    [SerializeField] private Animator animator;
+    
 
 
     private void Start()
@@ -29,7 +29,6 @@ public class PlayerAttack : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.P))
             {
-                animator.Play("Attack");
 
                 Debug.Log("atk");
                 animator.Play("Attack");
@@ -46,10 +45,7 @@ public class PlayerAttack : MonoBehaviour
                 nextAttackTime = Time.time + cooldownTime;
             } 
         }
-        else
-        {
-            animator.Play("Idle");
-        }
+        
     }
 
     /*private void BadUpdate()
