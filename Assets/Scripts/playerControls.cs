@@ -30,7 +30,7 @@ public class playerControls : MonoBehaviour
         }
         if (Input.GetKey(KeyCode.D)) moveInput = 1f;
         {
-            animator.Play("run");
+            //animator.Play("run");
         }
 
 
@@ -39,6 +39,7 @@ public class playerControls : MonoBehaviour
             rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
             if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
             isGrounded = false;
+            Debug.Log("jump");
         }
 
         if (Input.GetKeyDown(KeyCode.S))
