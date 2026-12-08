@@ -27,20 +27,14 @@ public class playerControls : MonoBehaviour
         if (Input.GetKey(KeyCode.A)) 
         {
             moveInput = -1f;
+            animator.Play("run left");
+
         }
+        
         else if (Input.GetKey(KeyCode.D))
         {
             moveInput = 1f;
             animator.Play("run");
-        }
-        else if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
-        {
-
-            rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
-            if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
-            isGrounded = false;
-            Debug.Log("jump");
-            animator.Play("Jump");
 
         } else if (Input.GetKeyDown(KeyCode.S))
         {
@@ -65,8 +59,16 @@ public class playerControls : MonoBehaviour
             animator.Play("Idle");
 
         }
+        if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
+        {
 
-    }
+            rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
+            if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
+            isGrounded = false;
+            Debug.Log("jump");
+            animator.Play("Jump");
+        }
+        }
 
     private void FixedUpdate()
     {

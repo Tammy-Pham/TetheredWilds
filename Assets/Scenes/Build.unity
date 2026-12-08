@@ -1223,7 +1223,6 @@ MonoBehaviour:
   enemyLayer:
     serializedVersion: 2
     m_Bits: 64
-  animator: {fileID: 0}
 --- !u!114 &229973419
 MonoBehaviour:
   m_ObjectHideFlags: 0
