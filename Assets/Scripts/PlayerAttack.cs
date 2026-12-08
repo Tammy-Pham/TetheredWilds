@@ -11,6 +11,7 @@ public class PlayerAttack : MonoBehaviour
     private float nextAttackTime;
     [SerializeField] private float cooldownTime = 1.0f;
     [SerializeField] private LayerMask enemyLayer;
+    [SerializeField] private Animator animator;
 
 
     private void Start()
@@ -30,6 +31,8 @@ public class PlayerAttack : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.P))
             {
+                animator.Play("Attack");
+
                 Debug.Log("atk");
                 RaycastHit2D hit = Physics2D.BoxCast(transform.position, Vector3.one*0.5f, 0, transform.right, 3.0f, enemyLayer);
                 if(hit != null)
@@ -42,7 +45,11 @@ public class PlayerAttack : MonoBehaviour
                     }
                 }
                 nextAttackTime = Time.time + cooldownTime;
-            }
+            } 
+        }
+        else
+        {
+            animator.Play("Idle");
         }
     }
 

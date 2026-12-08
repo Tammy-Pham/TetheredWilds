@@ -29,34 +29,28 @@ public class playerControls : MonoBehaviour
         {
             moveInput = -1f;
         }
-        if (Input.GetKey(KeyCode.D))
+        else if (Input.GetKey(KeyCode.D))
         {
             moveInput = 1f;
             animator.Play("run");
         }
-        else if(moveInput == 0f)
-        {
-            animator.Play("Idle");
-        }
-
-
-
-        if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
+       else if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
         {
             animator.Play("Jump");
             rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
             if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
             isGrounded = false;
             Debug.Log("jump");
-           
-        }
 
-        if (Input.GetKeyDown(KeyCode.S))
+        }
+        else if (Input.GetKeyDown(KeyCode.S))
         {
-            if(doubleTapTime > Time.time && lastKeyCode == KeyCode.S)
+            if (doubleTapTime > Time.time && lastKeyCode == KeyCode.S)
             {
                 //will only make you dash left
                 StartCoroutine(Dash(-1f));
+
+                animator.Play("Dash");
             }
             else
             {
@@ -65,6 +59,15 @@ public class playerControls : MonoBehaviour
             }
 
             lastKeyCode = KeyCode.S;
+        } else if (Input.GetKeyDown(KeyCode.p))
+        {
+            animator.Play("Attack");
+        }
+        else
+        {
+
+            animator.Play("Idle");
+
         }
 
     }
