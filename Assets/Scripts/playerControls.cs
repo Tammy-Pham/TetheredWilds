@@ -8,6 +8,7 @@ public class playerControls : MonoBehaviour
     public float jumpforce = 2f;
     private bool isGrounded;
     public float moveInput;
+    [SerializeField] private Animator animator;
 
 
     public float dashDistance = 15f;
@@ -24,7 +25,14 @@ public class playerControls : MonoBehaviour
     {
         moveInput = 0f;
         if (Input.GetKey(KeyCode.A)) moveInput = -1f;
+        {
+
+        }
         if (Input.GetKey(KeyCode.D)) moveInput = 1f;
+        {
+            animator.Play("run");
+        }
+
 
         if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
         {
@@ -58,6 +66,7 @@ public class playerControls : MonoBehaviour
             rb.linearVelocity = new Vector2(moveInput * movespeed, rb.linearVelocity.y);
             //Debug.Log(rb.linearVelocity);
         }
+
     }
 
     private void OnCollisionStay2D(Collision2D collision)
