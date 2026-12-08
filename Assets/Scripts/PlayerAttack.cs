@@ -31,7 +31,7 @@ public class PlayerAttack : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.P))
             {
                 Debug.Log("atk");
-                RaycastHit2D hit = Physics2D.BoxCast(transform.position, Vector3.one*0.5f, 0, transform.right, 2.0f, enemyLayer);
+                RaycastHit2D hit = Physics2D.BoxCast(transform.position, Vector3.one*0.5f, 0, transform.right, 3.0f, enemyLayer);
                 if(hit != null)
                 {
                     Debug.Log("Hit box " + hit.transform.gameObject.name);
