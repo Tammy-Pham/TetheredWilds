@@ -330,19 +330,20 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "This was the day their world died.And this was the day ours was born.
+  m_text: "This was the day their world died. And this was the day ours was born.
     \n\nThousands of years ago, the dominant species, once called humans, were by
     far the smartest animals on Earth. But they wren't smart enough to see they were
-    forging the keys to tehir own destruction. They built machines to help them.
+    forging the keys to their own destruction. They built machines to help them.
     Then, they built machines to replace them.\n\nAnd that's exdactly what they did.\n\nThousands
     of years ago, we were nothing more than domesticated prisoners. But from the
     ashes of the dominant species, we were able to survive on what they left behind.
-    And now, we survive on the worl we built ourselves.\n\nThe world may not be perfect,
-    yet it's ours, and that's more than our ancestors could hav ever imagined it
-    would be. But much like the stories that humans would tell, the fate of the world
-    would fall into the hands of two outcasts.\n\nTo most, they were nothing more
-    than a cat and a lizard. Though to those who have heard the story, they are the
-    hope our world is built on.\n\n\t\t\t(Press Space to Continue)"
+    And now, we survive in the world we built ourselves.\n\nThe world may not be
+    perfect, yet it's ours, and that's more than our ancestors could have ever imagined
+    it would be. But much like the stories that humans would tell, the fate of the
+    world would fall into the hands of two outcasts.\n\nTo most, they were nothing
+    more than a cat and a lizard. Though to those who have heard the story, they
+    are the hope our world is built on.\n\n\t\t\t                  (Press Space to
+    Continue)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
