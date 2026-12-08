@@ -1,5 +1,4 @@
 using System.Collections;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class playerControls : MonoBehaviour
@@ -34,13 +33,21 @@ public class playerControls : MonoBehaviour
             moveInput = 1f;
             animator.Play("run");
         }
-       else if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
+        else
         {
-            animator.Play("Jump");
+            animator.Play("Idle");
+        }
+
+        if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
+        {
+            
             rb.AddForce(new Vector2(0, jumpforce), ForceMode2D.Impulse);
             if (Input.GetKeyDown(KeyCode.W)) Debug.Log("W pressed, grounded: " + isGrounded);
             isGrounded = false;
             Debug.Log("jump");
+            animator.Play("Jump");
+
+        }
 
         }
         else if (Input.GetKeyDown(KeyCode.S))
