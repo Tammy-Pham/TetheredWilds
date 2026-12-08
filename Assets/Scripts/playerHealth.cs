@@ -36,7 +36,7 @@ public class playerHealth : MonoBehaviour
     {
         sprite.color = Color.red;
         yield return new WaitForSeconds(1);
-        sprite.color = Color.blue;
+        sprite.color = Color.white;
     }
 
 }

@@ -965,7 +965,7 @@ Transform:
   m_GameObject: {fileID: 221355440}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.84, y: -0.39999998, z: -10}
+  m_LocalPosition: {x: -14.07, y: -2.2, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1085,7 +1085,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::playerControls
   rb: {fileID: 229973414}
   movespeed: 5
-  jumpforce: 7
+  jumpforce: 7.5
   moveInput: 0
   dashDistance: 5
 --- !u!212 &229973411
@@ -1273,9 +1273,9 @@ BoxCollider2D:
   m_Offset: {x: 0.15962219, y: 7.329748}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 9.68789, y: 15.9375}
-    newSize: {x: 10.493258, y: 16.642723}
+    pivot: {x: 0.49410582, y: 0.045805007}
+    oldSize: {x: 9.937901, y: 16.46875}
+    newSize: {x: 9.781644, y: 16.25}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -2254,7 +2254,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed348a433f87bf645b1c10b967edb458, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OnTriggerDialouge
-  triggerbox: {fileID: 1914947224}
+  triggerbox: {fileID: 392527609}
 --- !u!114 &392527611
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9254,7 +9254,7 @@ Transform:
   m_GameObject: {fileID: 1713856262}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.84, y: -0.39999998, z: -10}
+  m_LocalPosition: {x: -14.07, y: -2.2, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
