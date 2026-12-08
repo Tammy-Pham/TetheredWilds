@@ -31,7 +31,7 @@ public class PlayerAttack : MonoBehaviour
             {
 
                 Debug.Log("atk");
-                animator.Play("Attack");
+                
                 RaycastHit2D hit = Physics2D.BoxCast(transform.position, Vector3.one*0.5f, 0, transform.right, 3.0f, enemyLayer);
                 if(hit != null)
                 {
