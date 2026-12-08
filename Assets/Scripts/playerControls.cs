@@ -25,16 +25,16 @@ public class playerControls : MonoBehaviour
     void Update()
     {
         moveInput = 0f;
-        if (Input.GetKey(KeyCode.A)) moveInput = -1f;
+        if (Input.GetKey(KeyCode.A)) 
         {
-
+            moveInput = -1f;
         }
         if (Input.GetKey(KeyCode.D))
         {
             moveInput = 1f;
             animator.Play("run");
         }
-        else
+        else if(moveInput == 0f)
         {
             animator.Play("idle");
         }

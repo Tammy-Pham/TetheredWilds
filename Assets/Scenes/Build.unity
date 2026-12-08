@@ -284,7 +284,7 @@ Transform:
   m_GameObject: {fileID: 54096619}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 22, y: -3.7, z: 0}
+  m_LocalPosition: {x: 24.231781, y: -3.7, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -690,7 +690,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 169647504}
 --- !u!114 &169647509
 MonoBehaviour:
@@ -708,7 +708,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 169647505}
   player: {fileID: 229973412}
-  cooldownTime: 1
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -1203,7 +1203,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::playerHealth
   Healthtext: {fileID: 1743611489}
-  playerhealth: 3
+  playerhealth: 5
   sprite: {fileID: 229973411}
 --- !u!114 &229973417
 MonoBehaviour:
@@ -1219,7 +1219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
   enemyhealth: {fileID: 603396164}
   player: {fileID: 229973412}
-  cooldownTime: 1
+  cooldownTime: 0.5
   enemyLayer:
     serializedVersion: 2
     m_Bits: 64
@@ -1606,7 +1606,7 @@ Transform:
   m_GameObject: {fileID: 309989985}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 244.95001, y: -17.79, z: 0}
+  m_LocalPosition: {x: 17.231781, y: -3.574379, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -1754,7 +1754,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 328228007}
 --- !u!114 &328228012
 MonoBehaviour:
@@ -1772,7 +1772,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 328228008}
   player: {fileID: 229973412}
-  cooldownTime: 1
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -2496,7 +2496,7 @@ Transform:
   m_GameObject: {fileID: 405390170}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -44.07919, y: 11.197499, z: 0}
+  m_LocalPosition: {x: -48.07919, y: 11.197499, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3364,7 +3364,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 603396160}
 --- !u!114 &603396165
 MonoBehaviour:
@@ -3382,7 +3382,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 603396161}
   player: {fileID: 229973412}
-  cooldownTime: 2
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -3998,7 +3998,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 654536824}
 --- !u!114 &654536829
 MonoBehaviour:
@@ -4016,7 +4016,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 654536825}
   player: {fileID: 229973412}
-  cooldownTime: 2
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -4119,7 +4119,7 @@ Transform:
   m_GameObject: {fileID: 680842798}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.76, y: -2.86, z: 0}
+  m_LocalPosition: {x: -8.086435, y: -2.86, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4847,7 +4847,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 787944762}
 --- !u!114 &787944767
 MonoBehaviour:
@@ -4865,7 +4865,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 787944763}
   player: {fileID: 229973412}
-  cooldownTime: 2
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -5083,7 +5083,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 815081840}
 --- !u!114 &815081845
 MonoBehaviour:
@@ -5101,7 +5101,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 815081841}
   player: {fileID: 229973412}
-  cooldownTime: 2
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -5398,7 +5398,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 835118665}
 --- !u!114 &835118670
 MonoBehaviour:
@@ -5416,7 +5416,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 835118666}
   player: {fileID: 229973412}
-  cooldownTime: 2
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -5519,7 +5519,7 @@ Transform:
   m_GameObject: {fileID: 881180261}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 26.2, y: -3.5, z: 0}
+  m_LocalPosition: {x: 21.23177, y: -3.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5894,7 +5894,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 921136478}
 --- !u!114 &921136483
 MonoBehaviour:
@@ -5912,7 +5912,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 921136479}
   player: {fileID: 229973412}
-  cooldownTime: 2
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -6672,7 +6672,7 @@ Transform:
   m_GameObject: {fileID: 995640144}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -39.079178, y: 11.197496, z: 0}
+  m_LocalPosition: {x: -44.079178, y: 11.197496, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7293,7 +7293,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50579e7a76828434398b0b4d37db4ba6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  enemyhealth: 3
+  enemyhealth: 2
   sprite: {fileID: 1226669119}
 --- !u!114 &1226669124
 MonoBehaviour:
@@ -7311,7 +7311,7 @@ MonoBehaviour:
   attackRange: 1.5
   enemy: {fileID: 1226669120}
   player: {fileID: 229973412}
-  cooldownTime: 2
+  cooldownTime: 3
   PlayerLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -7739,7 +7739,7 @@ Transform:
   m_GameObject: {fileID: 1334005938}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -49.079205, y: 11.197498, z: 0}
+  m_LocalPosition: {x: -52.079205, y: 11.197498, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8822,7 +8822,7 @@ Transform:
   m_GameObject: {fileID: 1595314989}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.96, y: -2.86, z: 0}
+  m_LocalPosition: {x: -12.086404, y: -2.86, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9495,7 +9495,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -0.11993408, y: 0}
+  m_AnchoredPosition: {x: -0.11987305, y: 0}
   m_SizeDelta: {x: 201, y: 50}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1743611489
@@ -9518,7 +9518,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Health: 3'
+  m_text: 'Health: 5'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -10430,7 +10430,7 @@ Transform:
   m_GameObject: {fileID: 2015537014}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.81, y: -2.86, z: 0}
+  m_LocalPosition: {x: -17.086428, y: -2.86, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
