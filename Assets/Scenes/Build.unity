@@ -1087,7 +1087,7 @@ MonoBehaviour:
   movespeed: 5
   jumpforce: 7.5
   moveInput: 0
-  animator: {fileID: 0}
+  animator: {fileID: 229973421}
   dashDistance: 5
 --- !u!212 &229973411
 SpriteRenderer:

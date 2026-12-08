@@ -1,4 +1,5 @@
 using System.Collections;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class playerControls : MonoBehaviour
@@ -28,10 +29,16 @@ public class playerControls : MonoBehaviour
         {
 
         }
-        if (Input.GetKey(KeyCode.D)) moveInput = 1f;
+        if (Input.GetKey(KeyCode.D))
         {
-            //animator.Play("run");
+            moveInput = 1f;
+            animator.Play("run");
         }
+        else
+        {
+            animator.Play("idle");
+        }
+
 
 
         if ((Input.GetKeyDown(KeyCode.W) && isGrounded))
